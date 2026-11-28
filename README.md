@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://discord.gg/994">
-  <img src="https://i.ibb.co/rKh5FYk3/banner.gif" alt="banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/dolukadehiterstut/dolukadehiterstut/refs/heads/main/banner.gif" alt="banner" width="100%" />
 </a>
 
 <br/>
