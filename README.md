@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/-nxaxa-000000?style=for-the-badge&logo=github&logoColor=FF6600&labelColor=000000" alt="nxaxa" />
+<img src="https://img.shields.io/badge/-nxaxa-000000?style=for-the-badge&logo=github&logoColor=FF6600&labelColor=000000" alt="x6mzat" />
 
 # Hamzat Hudulov
 
