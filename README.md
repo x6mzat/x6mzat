@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/-nxaxa-000000?style=for-the-badge&logo=github&logoColor=FF6600&labelColor=000000" alt="x6mzat" />
+<img src="https://img.shields.io/badge/-x6mzat-000000?style=for-the-badge&logo=github&logoColor=FF6600&labelColor=000000" alt="x6mzat" />
 
 # Hamzat Hudulov
 
@@ -28,16 +28,16 @@ Information Security student at AzTU. I started as a Python developer and moved 
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[rmap](https://github.com/nxaxa/rmap)** | Fast async TCP/UDP port scanner with CIDR and IPv4/IPv6 targets, host discovery, service detection from TOML + regex signatures, adaptive concurrency and JSON output. Published on crates.io as `rmap-scanner`; reproducible benchmarks against nmap, fuzz targets and CI included. | `Rust` `tokio` |
-| **[quietprint](https://github.com/nxaxa/quietprint)** | Purely passive TCP/IP OS fingerprinting. Reads SYN and SYN+ACK packets from pcap/pcapng files or live capture, matches them against versioned TOML signatures and ranks OS candidates with per-field evidence. Never sends a packet. | `Rust` `libpcap` |
+| **[rmap](https://github.com/x6mzat/rmap)** | Fast async TCP/UDP port scanner with CIDR and IPv4/IPv6 targets, host discovery, service detection from TOML + regex signatures, adaptive concurrency and JSON output. Published on crates.io as `rmap-scanner`; reproducible benchmarks against nmap, fuzz targets and CI included. | `Rust` `tokio` |
+| **[quietprint](https://github.com/x6mzat/quietprint)** | Purely passive TCP/IP OS fingerprinting. Reads SYN and SYN+ACK packets from pcap/pcapng files or live capture, matches them against versioned TOML signatures and ranks OS candidates with per-field evidence. Never sends a packet. | `Rust` `libpcap` |
 
 #### Defensive & privacy
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[notEvilWifianymore](https://github.com/nxaxa/notEvilWifianymore)** | Strictly passive 802.11 wireless intrusion detection. Learns a baseline of your own access points, then detects evil twins, KARMA/MANA, beacon floods and deauth abuse with 13 rules. Includes trust scoring, SQLite alert history, an HTML dashboard, SIEM-style export and an optional seccomp sandbox. | `C++17` `libpcap` `nl80211` |
-| **[RCheck](https://github.com/nxaxa/rcheck)** | Static dependency and vulnerability scanner for Python and npm. Builds the dependency graph from lockfiles, checks exact versions against OSV.dev, and reports in terminal, JSON, HTML and SARIF. Never executes scanned code; incomplete scans are never reported as clean. | `Rust` |
-| **[privacyFox](https://github.com/nxaxa/privacyfox)** | Privacy-focused Firefox launcher for Linux. Runs Firefox in an isolated network namespace with a default-drop nftables kill switch, DNS and IPv6 leak protection, an ephemeral tmpfs profile and fail-closed exit-IP verification. | `Python` `PyQt6` `nftables` |
+| **[notEvilWifianymore](https://github.com/x6mzat/notEvilWifianymore)** | Strictly passive 802.11 wireless intrusion detection. Learns a baseline of your own access points, then detects evil twins, KARMA/MANA, beacon floods and deauth abuse with 13 rules. Includes trust scoring, SQLite alert history, an HTML dashboard, SIEM-style export and an optional seccomp sandbox. | `C++17` `libpcap` `nl80211` |
+| **[RCheck](https://github.com/x6mzat/rcheck)** | Static dependency and vulnerability scanner for Python and npm. Builds the dependency graph from lockfiles, checks exact versions against OSV.dev, and reports in terminal, JSON, HTML and SARIF. Never executes scanned code; incomplete scans are never reported as clean. | `Rust` |
+| **[privacyFox](https://github.com/x6mzat/privacyfox)** | Privacy-focused Firefox launcher for Linux. Runs Firefox in an isolated network namespace with a default-drop nftables kill switch, DNS and IPv6 leak protection, an ephemeral tmpfs profile and fail-closed exit-IP verification. | `Python` `PyQt6` `nftables` |
 
 ---
 
